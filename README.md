@@ -1,3 +1,11 @@
+<div align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mve-logo-horizontal-darkbg.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/mve-logo-horizontal-lightbg.png">
+    <img alt="Multimodal Video Evaluator (MVE) Logo" src="assets/mve-logo-horizontal-lightbg.png" width="500">
+  </picture>
+</div>
+
 # Multimodal Video Evaluator (MVE)
 
 [![Version](https://img.shields.io/badge/version-v2.0-blue.svg)](./prompts/v2.0/)
